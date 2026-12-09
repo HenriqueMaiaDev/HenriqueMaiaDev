@@ -1,4 +1,6 @@
-﻿param(
+﻿# Desde 12/2026 a capa e o rodapé seguem a identidade do site (preto, rosa #FF8FA6, Bit 3D)
+# e foram gerados no navegador a partir do site; as partes de capa e rodapé abaixo ficaram só como histórico.
+param(
     [string]$FontDir,
     [string]$OutDir
 )
@@ -180,9 +182,9 @@ $terminal = @"
 <style>
 $fontFace
 text { font-family: "Fira Code", monospace; font-size: ${FS}px; fill: #fff; }
-.k { font-weight: 600; fill: #fff; }
-.f { font-weight: 600; fill: #fff; text-decoration: underline; }
-.s { fill: #b5b5b5; }
+.k { font-weight: 600; fill: #ff8fa6; }
+.f { font-weight: 600; fill: #fafafa; }
+.s { fill: #a3a3a3; }
 .c { fill: #7a7a7a; font-style: italic; }
 .p { fill: #e8e8e8; }
 .n { fill: #4a4a4a; }
@@ -190,9 +192,9 @@ text { font-family: "Fira Code", monospace; font-size: ${FS}px; fill: #fff; }
 </style>
 <defs>
 $clips</defs>
-<rect x="1" y="1" width="$($TW - 2)" height="$($TH - 2)" rx="12" fill="#000" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+<rect x="1" y="1" width="$($TW - 2)" height="$($TH - 2)" rx="12" fill="#0a0a0a" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
 <line x1="1" y1="40" x2="$($TW - 1)" y2="40" stroke="#fff" stroke-opacity=".18"/>
-<circle cx="24" cy="21" r="6" fill="#fff"/>
+<circle cx="24" cy="21" r="6" fill="#ff8fa6"/>
 <circle cx="44" cy="21" r="6" fill="#fff" fill-opacity=".55"/>
 <circle cx="64" cy="21" r="6" fill="#fff" fill-opacity=".25"/>
 <text class="titulo" x="$($TW / 2)" y="25" text-anchor="middle">consulta-pedido.js — Blip · Executar script</text>
