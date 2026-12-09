@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://henriquemaiadev.github.io/">
+  <a href="https://henriquemaia.com.br/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-FF8FA6?style=for-the-badge&logoColor=0A0A0A" />
   </a>
   <a href="https://www.linkedin.com/in/henriquemaiadev/">
@@ -39,7 +39,7 @@ const henrique = {
 
 ## Meu site
 
-**[henriquemaiadev.github.io](https://henriquemaiadev.github.io/)**
+**[henriquemaia.com.br](https://henriquemaia.com.br/)**
 
 Dá pra testar dois bots de uma confeitaria de exemplo direto no navegador: o atendimento no chat e uma encomenda feita com WhatsApp Flow. O Bit, o robô do site, acompanha a página e responde perguntas sobre o meu trabalho.
 
@@ -72,9 +72,9 @@ Dá pra testar dois bots de uma confeitaria de exemplo direto no navegador: o at
 
 | Projeto | O que é | Ver online |
 |---|---|---|
-| [Portfólio](https://github.com/HenriqueMaiaDev/HenriqueMaiaDev.github.io) | Meu site, com demos de chatbot para testar e o Bit em 3D. | [abrir](https://henriquemaiadev.github.io/) |
-| [Drinkeiras](https://github.com/HenriqueMaiaDev/DrinkeirasWeb) | Site de um serviço de bartenders para eventos. O formulário de contato monta a mensagem e abre direto no WhatsApp. | [abrir](https://henriquemaiadev.github.io/DrinkeirasWeb/) |
-| [Larissa Torres](https://github.com/HenriqueMaiaDev/Larissa-Torres-WEB) | Site de apresentação para uma terapeuta. | [abrir](https://henriquemaiadev.github.io/Larissa-Torres-WEB/) |
+| [Portfólio](https://github.com/HenriqueMaiaDev/HenriqueMaiaDev.github.io) | Meu site, com demos de chatbot para testar e o Bit em 3D. | [abrir](https://henriquemaia.com.br/) |
+| [Drinkeiras](https://github.com/HenriqueMaiaDev/DrinkeirasWeb) | Site de um serviço de bartenders para eventos. O formulário de contato monta a mensagem e abre direto no WhatsApp. | [abrir](https://henriquemaia.com.br/DrinkeirasWeb/) |
+| [Larissa Torres](https://github.com/HenriqueMaiaDev/Larissa-Torres-WEB) | Site de apresentação para uma terapeuta. | [abrir](https://henriquemaia.com.br/Larissa-Torres-WEB/) |
 
 ## Atividade
 
