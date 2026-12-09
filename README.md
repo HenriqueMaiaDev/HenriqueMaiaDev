@@ -1,7 +1,7 @@
 <img src="assets/capa.svg" width="100%" alt="Henrique Maia, desenvolvedor de chatbots: bots que atendem de verdade" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FF8FA6&center=true&vCenter=true&width=520&lines=Desenvolvedor+de+chatbots;JavaScript+%E2%80%A2+APIs+REST+%E2%80%A2+HTML+%E2%80%A2+CSS;Bots+de+atendimento+e+vendas;Automa%C3%A7%C3%A3o+de+atendimento" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FF8FA6&center=true&vCenter=true&width=520&lines=Desenvolvedor+de+chatbots;JavaScript+%E2%80%A2+APIs+REST+%E2%80%A2+HTML+%E2%80%A2+CSS;Bots+de+atendimento+e+vendas;WhatsApp+e+outros+canais;Automa%C3%A7%C3%A3o+de+atendimento" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -24,14 +24,15 @@
 
 Oi! Sou o Henrique, desenvolvedor de chatbots.
 
-Crio e mantenho bots de atendimento e de vendas para empresas de varejo, saúde e e-commerce. O bot conversa com o cliente, entende o que ele quer, busca a informação no sistema da empresa e resolve ali mesmo, sem precisar de um atendente. Quando precisa, passa a conversa para uma pessoa.
+Crio e mantenho bots de atendimento e de vendas para empresas de varejo, saúde e e-commerce, no WhatsApp e em outros canais. O bot conversa com o cliente, entende o que ele quer, busca a informação no sistema da empresa e resolve ali mesmo, sem precisar de um atendente. Quando precisa, passa a conversa para uma pessoa.
 
 ```js
 const henrique = {
     cargo: "Chatbot Developer",
     linguagens: ["JavaScript", "HTML", "CSS"],
     integracoes: ["APIs REST", "JSON", "Webhooks"],
-    plataformas: ["Blip", "WhatsApp"],
+    plataforma: "Blip",
+    canais: "WhatsApp e outros",
     foco: "Automação de atendimento e integração entre sistemas"
 };
 ```
